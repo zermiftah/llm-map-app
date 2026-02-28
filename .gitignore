@@ -1,0 +1,52 @@
+######################################
+# ===== FRONTEND (Angular) =====
+######################################
+
+# Node modules
+frontend/node_modules/
+
+# Angular build output
+frontend/dist/
+frontend/.angular/
+frontend/.cache/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Environment files
+frontend/src/environments/*.local.ts
+
+######################################
+# ===== BACKEND (.NET) =====
+######################################
+
+# Build folders
+backend/bin/
+backend/obj/
+
+# User-specific files
+backend/*.user
+backend/*.suo
+backend/*.userosscache
+backend/*.sln.docstates
+
+# Logs
+backend/logs/
+
+######################################
+# ===== OS & GENERAL =====
+######################################
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Rider / Jetbrains
+.idea/
